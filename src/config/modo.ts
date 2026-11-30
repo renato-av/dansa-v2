@@ -3,4 +3,4 @@
  *   develop → true  (SEO completo)
  *   master  → false (demo: sin SEO y nunca indexable)
  */
-export const seoActivo: boolean = true;
+export const seoActivo: boolean = false;
