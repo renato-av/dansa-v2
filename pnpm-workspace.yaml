@@ -1,0 +1,4 @@
+# Ambos paquetes traen binarios ya compilados: no necesitan ejecutar scripts al instalar.
+allowBuilds:
+  '@parcel/watcher': false
+  '@swc/core': false

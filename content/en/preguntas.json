@@ -1,0 +1,103 @@
+{
+  "grupos": [
+    {
+      "titulo": "Booking and tickets",
+      "preguntas": [
+        {
+          "q": "How do I make my booking?",
+          "a": [
+            "Your night at DanSa starts here! Regular tickets are bought on [Joinnus](https://www.joinnus.com/events/art-culture/lima-dansa-67915?utm_source=portalweb-dansa&utm_medium=referral&utm_campaign=body&utm_term=20250711&utm_content=dansa), where you can select your seat. All payment cards are accepted and prices are in US dollars (USD).",
+            "Your ticket's QR code, digital or printed, is required for entry and is valid only for the booked date. See the other requirements in the [Terms and conditions](/en/terminos-y-condiciones/).",
+            "CONADIS and Cultural Mezzanine tickets are arranged by calling [01 219 9000](tel:012199000); CONADIS tickets also by WhatsApp on [934 268 558](https://wa.me/51934268558)."
+          ],
+          "validar": true
+        },
+        {
+          "q": "Can I choose where I sit?",
+          "a": [
+            "Yes, you can select your seat directly on the Joinnus platform at the time of purchase.",
+            "The venue is accessible for wheelchairs or people with reduced mobility in the orchestra area."
+          ]
+        },
+        {
+          "q": "What does the Cultural Mezzanine ticket include?",
+          "a": [
+            "It includes only access to the show of Peruvian music and dance (it does not include the tasting menu or the cocktails of the regular experience). Entry is from 9:10 p.m. and drinks can be bought à la carte during the show. This ticket is exclusively for Peruvian audiences and can be bought by calling [01 219 9000](tel:012199000) (national ID, DNI, will be requested at entry or purchase)."
+          ]
+        },
+        {
+          "q": "What happens if I cannot attend the show?",
+          "a": [
+            "Once tickets have been bought, there are no seat changes, date changes, returns or refunds."
+          ]
+        },
+        {
+          "q": "Corporate and travel agency bookings",
+          "a": [
+            "For quotes and bookings please contact: [ssaavedra@dansa.pe](mailto:ssaavedra@dansa.pe)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "The experience",
+      "preguntas": [
+        {
+          "q": "What is the culinary experience?",
+          "a": [
+            "A 6-course tasting menu paired with 3 cocktails, with live presentations of emblematic dishes that highlight Peruvian ingredients."
+          ]
+        },
+        {
+          "q": "What is the immersive show about?",
+          "a": [
+            "The immersive show complements the gastronomic experience with a sensory staging that combines art, culture and technology to transport you to the flavors and traditions of Peru."
+          ]
+        },
+        {
+          "q": "Is the show suitable for children?",
+          "a": [
+            "Yes, it is suitable for children aged 5, who need their own ticket and seat for the dinner and the show."
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Schedule and arrival",
+      "preguntas": [
+        {
+          "q": "What time does the show start?",
+          "a": [
+            "Doors open at 7:00 p.m. and the show starts at 8:00 p.m., lasting approximately 2 hours and 15 minutes. After that time entry will not be allowed and you will lose your ticket with no right to a refund or change of date. We recommend arriving at the stated time."
+          ]
+        },
+        {
+          "q": "Do you have parking?",
+          "a": [
+            "We offer free parking for the duration of the show at Calle Francisco Masías 2823, San Isidro. Half a block from Av. Javier Prado, opposite the La Positiva building.",
+            "You can check the location on [Google Maps](https://maps.app.goo.gl/2d5sCrSe7caUpGbt5) and see the reference plan here: [See plan](/media/estacionamiento.jpg).",
+            "A shuttle service also takes guests from the parking lot to the venue."
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Accessibility and food",
+      "preguntas": [
+        {
+          "q": "Where is the CONADIS area?",
+          "a": [
+            "CONADIS tickets are located in the orchestra area. Companions need their own ticket. To buy a CONADIS ticket, call [01 219 9000](tel:012199000) or WhatsApp [934 268 558](https://wa.me/51934268558).",
+            "You must also show your CONADIS card and national ID (DNI) to enter the event."
+          ]
+        },
+        {
+          "q": "Do you have options for allergies or dietary restrictions?",
+          "a": [
+            "The tasting menu may contain red meat, fish, scallops, citrus, capsaicin, peanuts, dairy, gluten, coriander, cacao and ferments. If you or any of your guests has a severe allergy to fish or scallops, contact us at least 72 hours before the event at [servicioalcliente@dansa.pe](mailto:servicioalcliente@dansa.pe), by phone on [01 219 9000](tel:012199000) or WhatsApp [934 268 558](https://wa.me/51934268558). Otherwise menu changes cannot be made at the venue."
+          ]
+        }
+      ]
+    }
+  ]
+}

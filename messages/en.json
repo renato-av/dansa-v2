@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "inicio": {
+      "titulo": "DanSa - Dances and Flavors of Peru | Dinner show in Lima",
+      "descripcion": "Let DanSa surprise you: a magical night where gastronomy and music come together to take you on a sensory journey through Peru."
+    },
+    "compartir": "DanSa - Dances and Flavors of Peru",
+    "mapa": {
+      "titulo": "Seating Map",
+      "descripcion": "Orchestra and mezzanine areas and prices at DanSa, the Peruvian dance and flavors dinner show in Lima."
+    },
+    "preguntas": {
+      "titulo": "FAQ",
+      "descripcion": "Bookings, schedule, parking, accessibility and allergies: everything to know before your DanSa night."
+    },
+    "contacto": {
+      "titulo": "Contact",
+      "descripcion": "Book or write to us: DanSa, Av. Rivera Navarrete 2692, Lima. Corporate and travel agency bookings."
+    },
+    "privacidad": {
+      "titulo": "Privacy Policy",
+      "descripcion": "Privacy and personal data protection at Dansa del Perú S.A.C."
+    },
+    "terminos": {
+      "titulo": "Terms and Conditions",
+      "descripcion": "Terms and conditions for buying tickets to the DanSa dinner show."
+    }
+  },
+  "nav": {
+    "inicio": "Home",
+    "mapa": "Seating Map",
+    "preguntas": "FAQ",
+    "contacto": "Contact",
+    "comprar": "Buy",
+    "menu": "Open menu",
+    "cerrar": "Close",
+    "principal": "Main",
+    "idioma": "Language",
+    "saltar": "Skip to content"
+  },
+  "pie": {
+    "enlaces": "Links",
+    "privacidad": "Privacy Policy",
+    "terminos": "Terms and Conditions",
+    "reservas": "Bookings",
+    "horario": "Hours",
+    "ingresoEtiqueta": "Recommended arrival:",
+    "ingreso": "6:50 p.m.",
+    "inicio": "Experience starts: 8:00 p.m.",
+    "servicioEtiqueta": "Customer service:",
+    "servicio": "Monday to Sunday, 10:00 a.m. to 7:00 p.m.",
+    "reclamaciones": "Complaints book",
+    "maqueta": "Concept mock-up. This is not the official website."
+  },
+  "whatsapp": {
+    "etiqueta": "Message us on WhatsApp",
+    "mensaje": "Hello! I am on the Dansa Perú website and would like more information."
+  },
+  "sonido": {
+    "activar": "Turn sound on",
+    "pausar": "Pause sound"
+  },
+  "temporada": {
+    "nombre": "Wankar",
+    "subtitulo": "The myth of the sacred drum",
+    "actos": {
+      "uno": {
+        "numero": "Act I",
+        "titulo": "The origin and the calling",
+        "texto": "To protect the Wankar, an ancestral drum that guards the memory of Peru, a group of sages divided it into four fragments. Centuries later, young Inti and the heiress Killa must join a mystical amulet that reveals the map to recover it and protect their people's identity from dark entities.",
+        "alt": "A man and a woman hold a large drum"
+      },
+      "dos": {
+        "numero": "Act II",
+        "titulo": "The quest and the sacrifice",
+        "texto": "Guided by age-old symbols, Inti and Killa travel through historic sanctuaries to uncover each piece of the drum and defeat the spirit guardians. Inti must pay a painful tribute, risking his own identity for a higher purpose.",
+        "alt": "A man and a woman in front of a large masked figure"
+      },
+      "tres": {
+        "numero": "Act III",
+        "titulo": "The heartbeat restored",
+        "texto": "In the final challenge they face the ultimate threat of the Great Devil. Now they must draw on the strength of their ancestors and the bond of their amulets to make the Wankar resound and give the nation back its priceless collective memory.",
+        "alt": "A man and a woman press their palms together"
+      }
+    }
+  },
+  "portada": {
+    "lema": "Feel Peru",
+    "promesa": "Enjoy a show that promises to be a feast for your senses.",
+    "comprar": "Buy tickets",
+    "trailer": "Watch the video",
+    "video": "Scenes from a night at DanSa",
+    "pausar": "Pause video",
+    "reproducir": "Play video",
+    "bajar": "Discover"
+  },
+  "sobre": {
+    "antetitulo": "About DanSa",
+    "titulo": "We bring together two of Peru's greatest sources of pride: its gastronomy and its traditional dances.",
+    "texto": "Through an innovative staging, the audience will live a sensory journey where flavors, rhythms and aesthetics combine into an unforgettable evening.",
+    "altMarinera": "Two dancers in white; he raises his hat",
+    "altMascara": "Dancer in a horned mask amid golden smoke"
+  },
+  "sabores": {
+    "antetitulo": "The flavors",
+    "titulo": "The rest is revealed at the table",
+    "tiempos": "course tasting menu",
+    "cocteles": "cocktails",
+    "duracion": "show length (approx.)",
+    "duracionValor": "2h 15",
+    "pista": "Bring the light closer",
+    "alt": "A creation from the experience, in shadow",
+    "nota": "Menu and cocktails: regular ticket."
+  },
+  "espectaculo": {
+    "antetitulo": "Our show",
+    "titulo": "WANKAR, the myth of the sacred drum"
+  },
+  "noche": {
+    "antetitulo": "A night at DanSa",
+    "titulo": "Music, dance and table",
+    "ampliar": "Enlarge photo",
+    "anterior": "Previous",
+    "siguiente": "Next",
+    "alt": {
+      "escenario": "The cast on stage",
+      "musicos": "Musicians on a balcony with their instruments",
+      "baile": "A couple dancing on stage under red light",
+      "copa": "Performer holding a vessel",
+      "servicio": "The team serving the tables",
+      "publico": "A character dancing among the audience",
+      "danza": "Dance under a starry sky",
+      "pareja": "Two dancers in colorful costumes",
+      "salon": "The hall with its tables and the DanSa screen",
+      "mesas": "The audience at their tables",
+      "elenco": "Cast greeting on stage"
+    }
+  },
+  "resenas": {
+    "antetitulo": "Tripadvisor",
+    "titulo": "What our guests take home",
+    "conteo": "{total} reviews",
+    "escribir": "Write a review",
+    "estrellas": "{n} out of 5",
+    "anterior": "Previous review",
+    "siguiente": "Next review",
+    "lista": "Reviews published on Tripadvisor"
+  },
+  "lugar": {
+    "antetitulo": "Seating map",
+    "titulo": "Choose your seat",
+    "desde": "From",
+    "menu": "Tasting menu, with alcoholic and non-alcoholic drinks",
+    "soloShow": "Tasting menu not included",
+    "platea": "Orchestra",
+    "mezzanine": "Mezzanine",
+    "cultural": "Cultural Mezzanine",
+    "ver": "See areas and prices",
+    "culturalNota": "Peruvian audiences only. Sold by phone: 01 219 9000."
+  },
+  "final": {
+    "alt": "DanSa presents Wankar, the myth of the sacred drum",
+    "titulo": "Let the drum resound"
+  },
+  "mapa": {
+    "antetitulo": "Areas and prices",
+    "titulo": "Seating Map",
+    "bajada": "Discover our seating areas",
+    "niveles": "Level",
+    "platea": "Orchestra",
+    "mezzanine": "Mezzanine",
+    "tarifas": "Fares and areas",
+    "zonas": {
+      "platea": "Orchestra",
+      "plateaPosterior": "Rear Orchestra",
+      "mezzanine": "Mezzanine",
+      "mezzaninePosterior": "Rear Mezzanine",
+      "cultural": "Cultural Mezzanine"
+    },
+    "conadis": "CONADIS",
+    "menu": "Tasting menu (incl. alcoholic and non-alcoholic drinks)",
+    "soloShow": "Tasting menu not included",
+    "culturalNota": "Entry from 9:10 p.m.; no access once the show has started. Cocktails are not included; à la carte drinks are available. For Peruvian audiences only: you can buy it by calling 01 219 9000 (national ID (DNI) is requested at entry or purchase).",
+    "conadisNota": "CONADIS tickets are sold by phone at 01 219 9000 or by WhatsApp at 934 268 558. You must show your CONADIS card and national ID (DNI) to enter. Companions need their own ticket.",
+    "plateaNota": "First floor, shared tables subject to availability. Accessible for wheelchairs or people with reduced mobility.",
+    "mezzanineNota": "Second floor, seats with shared tables and a privileged view. Not suitable for wheelchairs or reduced mobility.",
+    "ayuda": "Tap an area to find it on the plan.",
+    "informativo": "On Joinnus you can choose your seat. CONADIS and Cultural Mezzanine tickets are arranged by phone.",
+    "plano": "{nivel} plan: stage at the front and seating areas by colour",
+    "ampliar": "See original plan",
+    "lupa": "Hover to magnify.",
+    "lupaTactil": "Drag your finger to magnify."
+  },
+  "preguntas": {
+    "antetitulo": "FAQ",
+    "titulo": "Frequently asked questions",
+    "buscar": "Search a question",
+    "vacio": "No questions match your search.",
+    "otra": "Still have a question?",
+    "contactar": "Contact us",
+    "validar": "To be confirmed"
+  },
+  "contacto": {
+    "antetitulo": "Bookings",
+    "titulo": "Contact",
+    "directo": "Contact us directly",
+    "whatsapp": "WhatsApp",
+    "llamar": "Call",
+    "correo": "Email",
+    "horarioTitulo": "Hours",
+    "corporativoTitulo": "Corporate and travel agency bookings",
+    "form": {
+      "titulo": "Leave a message",
+      "nombre": "Full name",
+      "email": "Email",
+      "telefono": "Phone",
+      "asunto": "Subject",
+      "mensaje": "Message",
+      "enviar": "Send message",
+      "requerido": "This field is required",
+      "correoInvalido": "Enter a valid email",
+      "demo": "This is a mock-up: the form is complete, but the message was not sent.",
+      "ejemplos": {
+        "nombre": "e.g. Mary Smith",
+        "email": "you@example.com",
+        "telefono": "e.g. +51 999 999 999",
+        "asunto": "e.g. Group booking",
+        "mensaje": "Tell us how we can help"
+      }
+    },
+    "direccion": "Address",
+    "llegada": {
+      "titulo": "Getting here",
+      "comoLlegar": "Open in Google Maps",
+      "verEnMapa": "Show on map",
+      "localMarco": "Map of DanSa at Av. Rivera Navarrete 2692, Lince",
+      "estacionamientoMarco": "Map of the parking lot at Calle Francisco Masías 2823, San Isidro",
+      "estaciona": {
+        "titulo": "Parking",
+        "texto": "Free for the duration of the show. Calle Francisco Masías 2823, San Isidro. Half a block from Av. Javier Prado, opposite the La Positiva building. Regular tickets only."
+      },
+      "traslado": {
+        "titulo": "Transfer to the venue",
+        "texto": "In-house transport from the parking lot to the venue. It is not adapted for wheelchairs."
+      },
+      "show": {
+        "titulo": "Enjoy the show",
+        "texto": "Av. Rivera Navarrete 2692, Lince."
+      }
+    }
+  },
+  "legal": {
+    "indice": "Contents",
+    "aviso": "This translation is provided for reference only. The Spanish version is the legally binding one.",
+    "subtituloTerminos": "Ticket purchase for the dinner show"
+  },
+  "noEncontrada": {
+    "titulo": "This scene does not exist",
+    "volver": "Back to home"
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "inicio": {
+      "titulo": "Inicio - DanSa",
+      "descripcion": "Déjate sorprender por DanSa, una noche llena de magia donde la gastronomía y la música se unen para llevarte en un viaje sensorial por el Perú."
+    },
+    "compartir": "DanSa - Danzas y Sabores del Perú",
+    "mapa": {
+      "titulo": "Mapa de Asientos",
+      "descripcion": "Zonas y precios de platea y mezzanine en DanSa, la cena show de danzas y sabores del Perú en Lima."
+    },
+    "preguntas": {
+      "titulo": "Preguntas Frecuentes",
+      "descripcion": "Reservas, horarios, estacionamiento, accesibilidad y alergias: resuelve tus dudas antes de vivir DanSa."
+    },
+    "contacto": {
+      "titulo": "Contacto",
+      "descripcion": "Reserva o escríbenos: DanSa, Av. Rivera Navarrete 2692, Lima. Reservas corporativas y agencias de viajes."
+    },
+    "privacidad": {
+      "titulo": "Políticas de privacidad",
+      "descripcion": "Privacidad y protección de datos personales de Dansa del Perú S.A.C."
+    },
+    "terminos": {
+      "titulo": "Términos y condiciones",
+      "descripcion": "Términos y condiciones de compra de entradas para la cena show DanSa."
+    }
+  },
+  "nav": {
+    "inicio": "Inicio",
+    "mapa": "Mapa de Asientos",
+    "preguntas": "Preguntas Frecuentes",
+    "contacto": "Contacto",
+    "comprar": "Comprar",
+    "menu": "Abrir menú",
+    "cerrar": "Cerrar",
+    "principal": "Principal",
+    "idioma": "Idioma",
+    "saltar": "Ir al contenido"
+  },
+  "pie": {
+    "enlaces": "Enlaces",
+    "privacidad": "Políticas de privacidad",
+    "terminos": "Términos y condiciones",
+    "reservas": "Reservas",
+    "horario": "Horario de atención",
+    "ingresoEtiqueta": "Horario recomendado de ingreso:",
+    "ingreso": "06:50 p.m.",
+    "inicio": "Inicio de experiencia: 08:00 p.m.",
+    "servicioEtiqueta": "Servicio al cliente:",
+    "servicio": "Lunes a domingo de 10:00 am a 7:00 pm.",
+    "reclamaciones": "Libro de reclamaciones",
+    "maqueta": "Maqueta conceptual. No es el sitio oficial."
+  },
+  "whatsapp": {
+    "etiqueta": "Escríbenos por WhatsApp",
+    "mensaje": "¡Hola! Estoy en la página web de Dansa Perú y requiero más información."
+  },
+  "sonido": {
+    "activar": "Activar sonido",
+    "pausar": "Pausar sonido"
+  },
+  "temporada": {
+    "nombre": "Wankar",
+    "subtitulo": "El mito del tambor sagrado",
+    "actos": {
+      "uno": {
+        "numero": "Acto I",
+        "titulo": "El origen y el llamado",
+        "texto": "Para proteger el Wankar, un tambor ancestral que custodia la memoria del Perú, unos sabios lo dividieron en cuatro fragmentos. Siglos después, el joven Inti y la heredera Killa deberán unir un amuleto místico que les revela el mapa para recuperarlo y proteger la identidad de su pueblo frente a entidades oscuras.",
+        "alt": "Un hombre y una mujer sostienen un gran tambor"
+      },
+      "dos": {
+        "numero": "Acto II",
+        "titulo": "La búsqueda y el sacrificio",
+        "texto": "Guiados por símbolos milenarios, Inti y Killa recorren santuarios históricos para revelar cada pieza del tambor y vencer a los guardianes espirituales, Inti deberá asumir un doloroso tributo arriesgando su propia identidad en favor de un propósito superior.",
+        "alt": "Un hombre y una mujer ante una gran figura con máscara"
+      },
+      "tres": {
+        "numero": "Acto III",
+        "titulo": "La restauración del latido",
+        "texto": "En el desafío final enfrentan la amenaza definitiva del Diablo Mayor. Ahora deberán apoyarse de la fuerza de sus ancestros y la conexión de sus amuletos para lograr hacer resonar el Wankar y devolverle a la nación su invaluable memoria colectiva.",
+        "alt": "Un hombre y una mujer juntan las palmas de sus manos"
+      }
+    }
+  },
+  "portada": {
+    "lema": "Siente el Perú",
+    "promesa": "Disfruta de un espectáculo que promete ser un festín para tus sentidos.",
+    "comprar": "Comprar Entrada",
+    "trailer": "Ver el video",
+    "video": "Imágenes de una noche en DanSa",
+    "pausar": "Pausar video",
+    "reproducir": "Reproducir video",
+    "bajar": "Descubre"
+  },
+  "sobre": {
+    "antetitulo": "Sobre DanSa",
+    "titulo": "Fusionamos dos de los mayores orgullos del Perú, su gastronomía y sus danzas tradicionales.",
+    "texto": "A través de una puesta en escena innovadora, el público vivirá un viaje sensorial donde los sabores, los ritmos y la estética se combinan para ofrecer una velada inolvidable.",
+    "altMarinera": "Pareja de danzantes con traje blanco; él alza su sombrero",
+    "altMascara": "Danzante con máscara de cuernos entre humo dorado"
+  },
+  "sabores": {
+    "antetitulo": "Los sabores",
+    "titulo": "Lo demás se descubre en la mesa",
+    "tiempos": "tiempos de menú degustación",
+    "cocteles": "cócteles",
+    "duracion": "de show (aprox.)",
+    "duracionValor": "2h 15",
+    "pista": "Acerca la luz",
+    "alt": "Una creación de la experiencia, en penumbra",
+    "nota": "Menú y cócteles: entrada regular."
+  },
+  "espectaculo": {
+    "antetitulo": "Nuestro espectáculo",
+    "titulo": "WANKAR, el mito del tambor sagrado"
+  },
+  "noche": {
+    "antetitulo": "La noche en DanSa",
+    "titulo": "Música, danza y mesa",
+    "ampliar": "Ampliar foto",
+    "anterior": "Anterior",
+    "siguiente": "Siguiente",
+    "alt": {
+      "escenario": "El elenco en el escenario",
+      "musicos": "Músicos en un balcón con sus instrumentos",
+      "baile": "Pareja bailando en escena bajo luz roja",
+      "copa": "Artista sosteniendo una vasija",
+      "servicio": "El equipo sirviendo las mesas",
+      "publico": "Un personaje danza entre el público",
+      "danza": "Danza bajo un cielo estrellado",
+      "pareja": "Pareja de danzantes con trajes de colores",
+      "salon": "El salón con las mesas y la pantalla de DanSa",
+      "mesas": "El público en sus mesas",
+      "elenco": "Elenco saludando en el escenario"
+    }
+  },
+  "resenas": {
+    "antetitulo": "Tripadvisor",
+    "titulo": "Lo que se lleva el público",
+    "conteo": "{total} reseñas",
+    "escribir": "Escribe una reseña",
+    "estrellas": "{n} de 5",
+    "anterior": "Reseña anterior",
+    "siguiente": "Reseña siguiente",
+    "lista": "Reseñas publicadas en Tripadvisor"
+  },
+  "lugar": {
+    "antetitulo": "Mapa de asientos",
+    "titulo": "Elige tu lugar",
+    "desde": "Desde",
+    "menu": "Menú degustación, con bebidas con y sin alcohol",
+    "soloShow": "No incluye menú degustación",
+    "platea": "Platea",
+    "mezzanine": "Mezzanine",
+    "cultural": "Mezzanine Cultural",
+    "ver": "Ver zonas y precios",
+    "culturalNota": "Solo público peruano. Se compra por teléfono: 01 219 9000."
+  },
+  "final": {
+    "alt": "DanSa presenta Wankar, el mito del tambor sagrado",
+    "titulo": "Que resuene el tambor"
+  },
+  "mapa": {
+    "antetitulo": "Zonas y precios",
+    "titulo": "Mapa de Asientos",
+    "bajada": "Conoce las zonas de asientos que ofrecemos",
+    "niveles": "Nivel",
+    "platea": "Platea",
+    "mezzanine": "Mezzanine",
+    "tarifas": "Tarifas y zonas",
+    "zonas": {
+      "platea": "Platea",
+      "plateaPosterior": "Platea Posterior",
+      "mezzanine": "Mezzanine",
+      "mezzaninePosterior": "Mezzanine Posterior",
+      "cultural": "Mezzanine Cultural"
+    },
+    "conadis": "CONADIS",
+    "menu": "Menú degustación (incl. bebidas alcohólicas y sin alcohol)",
+    "soloShow": "No incluye menú degustación",
+    "culturalNota": "Ingreso desde las 9:10 p.m.; no se permite el acceso una vez iniciado el espectáculo. No incluye cócteles; hay bebidas a la carta. Exclusiva para público peruano: se puede adquirir llamando al 01 219 9000 (se solicitará DNI al ingresar o comprar).",
+    "conadisNota": "Las entradas CONADIS se adquieren llamando al 01 219 9000 o por WhatsApp al 934 268 558. Para ingresar es indispensable presentar el carné CONADIS y DNI. Los acompañantes deben contar con su propia entrada.",
+    "plateaNota": "Primer nivel, con mesas compartidas según disponibilidad. Accesible en silla de ruedas o para personas con movilidad reducida.",
+    "mezzanineNota": "Segundo nivel, butacas con mesas compartidas y vista privilegiada. No habilitada para sillas de ruedas o movilidad reducida.",
+    "ayuda": "Toca una zona para ubicarla en el plano.",
+    "informativo": "En Joinnus puedes elegir tu ubicación. Las entradas CONADIS y Mezzanine Cultural se gestionan por teléfono.",
+    "plano": "Plano de {nivel}: escenario al frente y zonas de asientos por color",
+    "ampliar": "Ver plano original",
+    "lupa": "Pasa el cursor para ampliar.",
+    "lupaTactil": "Desliza el dedo para ampliar."
+  },
+  "preguntas": {
+    "antetitulo": "FAQ",
+    "titulo": "Preguntas Frecuentes",
+    "buscar": "Buscar una pregunta",
+    "vacio": "No encontramos preguntas con esa búsqueda.",
+    "otra": "¿Te quedó otra duda?",
+    "contactar": "Contáctanos",
+    "validar": "Por validar"
+  },
+  "contacto": {
+    "antetitulo": "Reservas",
+    "titulo": "Contacto",
+    "directo": "Contáctenos directamente",
+    "whatsapp": "WhatsApp",
+    "llamar": "Llamar",
+    "correo": "Correo",
+    "horarioTitulo": "Horario de atención",
+    "corporativoTitulo": "Reservas Corporativa y de Agencias de viajes",
+    "form": {
+      "titulo": "Dejar un mensaje",
+      "nombre": "Nombre completo",
+      "email": "E-Mail",
+      "telefono": "Teléfono",
+      "asunto": "Asunto",
+      "mensaje": "Mensaje",
+      "enviar": "Enviar mensaje",
+      "requerido": "Este campo es requerido",
+      "correoInvalido": "Escribe un correo válido",
+      "demo": "Esto es una maqueta: el formulario está completo, pero el mensaje no se envió.",
+      "ejemplos": {
+        "nombre": "Ej. María Quispe",
+        "email": "tucorreo@ejemplo.com",
+        "telefono": "Ej. 999 999 999",
+        "asunto": "Ej. Reserva para un grupo",
+        "mensaje": "Cuéntanos en qué podemos ayudarte"
+      }
+    },
+    "direccion": "Dirección",
+    "llegada": {
+      "titulo": "Cómo llegar",
+      "comoLlegar": "Abrir en Google Maps",
+      "verEnMapa": "Ver en el mapa",
+      "localMarco": "Mapa de DanSa en Av. Rivera Navarrete 2692, Lince",
+      "estacionamientoMarco": "Mapa del estacionamiento en Calle Francisco Masías 2823, San Isidro",
+      "estaciona": {
+        "titulo": "Estacionamiento",
+        "texto": "Gratuito durante el show. Calle Francisco Masías 2823, San Isidro. A media cuadra de la Av. Javier Prado, frente al edificio de La Positiva. Solo entradas regulares."
+      },
+      "traslado": {
+        "titulo": "Traslado al local",
+        "texto": "Movilidad interna desde el estacionamiento hasta el local. No está adaptada para sillas de ruedas."
+      },
+      "show": {
+        "titulo": "Vive el show",
+        "texto": "Av. Rivera Navarrete 2692, Lince."
+      }
+    }
+  },
+  "legal": {
+    "indice": "Contenido",
+    "aviso": "",
+    "subtituloTerminos": "Compra de entradas para cena show"
+  },
+  "noEncontrada": {
+    "titulo": "Esta escena no existe",
+    "volver": "Volver al inicio"
+  }
+}

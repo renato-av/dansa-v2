@@ -1,0 +1,103 @@
+{
+  "grupos": [
+    {
+      "titulo": "Reserva y entradas",
+      "preguntas": [
+        {
+          "q": "¿Cómo realizo mi reserva?",
+          "a": [
+            "¡Tu noche en DanSa empieza aquí! Las entradas regulares se compran en [Joinnus](https://www.joinnus.com/events/art-culture/lima-dansa-67915?utm_source=portalweb-dansa&utm_medium=referral&utm_campaign=body&utm_term=20250711&utm_content=dansa), donde puedes seleccionar tu ubicación. Se aceptan todas las tarjetas de pago y el precio está en dólares americanos (USD).",
+            "El código QR de tu entrada, en digital o impreso, es obligatorio para ingresar y es válido solo para la fecha reservada. Revisa los demás requisitos en [Términos y condiciones](/terminos-y-condiciones/).",
+            "Las entradas CONADIS y Mezzanine Cultural se gestionan llamando al [01 219 9000](tel:012199000); las CONADIS, también por WhatsApp al [934 268 558](https://wa.me/51934268558)."
+          ],
+          "validar": true
+        },
+        {
+          "q": "¿Puedo escoger la ubicación de los asientos?",
+          "a": [
+            "Sí, puedes seleccionar tu ubicación directamente en la plataforma Joinnus al momento de la compra.",
+            "El recinto cuenta con accesibilidad para sillas de ruedas o personas con movilidad reducida en la zona de platea."
+          ]
+        },
+        {
+          "q": "¿Qué incluye la entrada Mezzanine Cultural?",
+          "a": [
+            "Incluye únicamente el acceso al espectáculo de música y danzas peruanas (no incluye el menú degustación ni los cócteles de la experiencia regular). El ingreso es a partir de las 9:10 p.m. y podrán comprar bebidas a la carta en el local durante el show. Esta entrada es exclusiva para el público peruano y se puede adquirir llamando al [01 219 9000](tel:012199000) (se solicitará DNI al ingresar o comprar)."
+          ]
+        },
+        {
+          "q": "¿Qué pasa si no puedo asistir al show?",
+          "a": [
+            "Una vez compradas las entradas, no se realizarán reubicaciones, cambios de fecha, devoluciones o reembolsos."
+          ]
+        },
+        {
+          "q": "Reservas corporativas o agencias de viaje",
+          "a": [
+            "Para cotizaciones y reservas contactarse con: [ssaavedra@dansa.pe](mailto:ssaavedra@dansa.pe)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "La experiencia",
+      "preguntas": [
+        {
+          "q": "¿En qué consiste la experiencia culinaria?",
+          "a": [
+            "Es un menú degustación de 6 tiempos acompañado de 3 cócteles, con presentaciones en vivo de platos emblemáticos que resaltan los insumos peruanos."
+          ]
+        },
+        {
+          "q": "¿De qué trata el show inmersivo?",
+          "a": [
+            "El show inmersivo complementa la experiencia gastronómica con una puesta en escena sensorial que combina arte, cultura y tecnología para transportarte a los sabores y tradiciones del Perú."
+          ]
+        },
+        {
+          "q": "¿El show es apto para niños?",
+          "a": [
+            "Sí, es apto para niños de 5 años quienes requieren su propia entrada y asiento para la cena y el espectáculo."
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Horarios y llegada",
+      "preguntas": [
+        {
+          "q": "¿A qué hora inicia el show?",
+          "a": [
+            "El acceso al local es a partir de las 7:00 pm, el show inicia a las 8:00 pm teniendo una duración aproximada de 2 horas y 15 minutos. Después de esta hora, no se permitirá el ingreso al local, perderá su entrada sin derecho a reembolso o cambio de fecha. Recomendamos a nuestros clientes llegar a la hora citada."
+          ]
+        },
+        {
+          "q": "¿Cuentan con estacionamiento?",
+          "a": [
+            "Ofrecemos estacionamiento gratuito durante la duración del show en Calle Francisco Masías 2823, San Isidro. Referencia: A media cuadra de la Av. Javier Prado, frente al edificio de La Positiva.",
+            "Puede consultar la ubicación en [Google Maps](https://maps.app.goo.gl/2d5sCrSe7caUpGbt5) y visualizar el plano referencial en el siguiente enlace: [Ver plano](/media/estacionamiento.jpg).",
+            "Asimismo, se ofrece un servicio de movilidad interna para trasladar a los asistentes desde el estacionamiento hasta el local del espectáculo."
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Accesibilidad y alimentación",
+      "preguntas": [
+        {
+          "q": "¿Dónde está ubicada la zona CONADIS?",
+          "a": [
+            "Las entradas CONADIS estarán ubicadas dentro de la zona platea. Los acompañantes deberán contar con su propia entrada. Para adquirir la entrada CONADIS, comunicarse al [01 219 9000](tel:012199000) o al WhatsApp [934 268 558](https://wa.me/51934268558).",
+            "Además, será indispensable presentar el carnet CONADIS y DNI para poder ingresar al evento."
+          ]
+        },
+        {
+          "q": "¿Cuentan con opciones para personas con alergias o restricciones alimentarias?",
+          "a": [
+            "El menú degustación puede contener carnes rojas, pescados, concha de abanico, cítricos, capsaicina, maní, lácteos, gluten, culantro, cacao y fermentos. Si usted o alguno de sus invitados tiene alergia severa al pescado o a las conchas de abanico, comuníquese con nosotros al menos 72 horas antes del evento al correo [servicioalcliente@dansa.pe](mailto:servicioalcliente@dansa.pe), al teléfono [01 219 9000](tel:012199000) o al WhatsApp [934 268 558](https://wa.me/51934268558). De lo contrario, no será posible realizar cambios del menú en el local."
+          ]
+        }
+      ]
+    }
+  ]
+}

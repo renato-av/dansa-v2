@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "inicio": {
+      "titulo": "DanSa - 秘鲁舞蹈与美味 | 利马晚宴秀",
+      "descripcion": "让 DanSa 给您惊喜：一个充满魔力的夜晚，美食与音乐交融，带您踏上穿越秘鲁的感官之旅。"
+    },
+    "compartir": "DanSa - 秘鲁舞蹈与美味",
+    "mapa": {
+      "titulo": "座位图",
+      "descripcion": "DanSa 利马秘鲁舞蹈美食晚宴秀的池座与楼座区域及票价。"
+    },
+    "preguntas": {
+      "titulo": "常见问题",
+      "descripcion": "订票、时间、停车、无障碍与过敏：观看 DanSa 之前需要了解的事项。"
+    },
+    "contacto": {
+      "titulo": "联系我们",
+      "descripcion": "订位或留言：DanSa，利马 Av. Rivera Navarrete 2692。企业及旅行社订位。"
+    },
+    "privacidad": {
+      "titulo": "隐私政策",
+      "descripcion": "Dansa del Perú S.A.C. 的隐私与个人数据保护政策。"
+    },
+    "terminos": {
+      "titulo": "条款与条件",
+      "descripcion": "DanSa 晚宴秀购票条款与条件。"
+    }
+  },
+  "nav": {
+    "inicio": "首页",
+    "mapa": "座位图",
+    "preguntas": "常见问题",
+    "contacto": "联系我们",
+    "comprar": "购票",
+    "menu": "打开菜单",
+    "cerrar": "关闭",
+    "principal": "主导航",
+    "idioma": "语言",
+    "saltar": "跳到正文"
+  },
+  "pie": {
+    "enlaces": "链接",
+    "privacidad": "隐私政策",
+    "terminos": "条款与条件",
+    "reservas": "订位",
+    "horario": "服务时间",
+    "ingresoEtiqueta": "建议入场时间：",
+    "ingreso": "18:50",
+    "inicio": "体验开始时间：20:00",
+    "servicioEtiqueta": "客户服务：",
+    "servicio": "周一至周日 10:00 至 19:00。",
+    "reclamaciones": "投诉簿",
+    "maqueta": "概念原型，并非官方网站。"
+  },
+  "whatsapp": {
+    "etiqueta": "通过 WhatsApp 联系我们",
+    "mensaje": "您好！我正在浏览 Dansa Perú 网站，希望了解更多信息。"
+  },
+  "sonido": {
+    "activar": "打开声音",
+    "pausar": "暂停声音"
+  },
+  "temporada": {
+    "nombre": "Wankar",
+    "subtitulo": "圣鼓的传说",
+    "actos": {
+      "uno": {
+        "numero": "第一幕",
+        "titulo": "起源与召唤",
+        "texto": "Wankar 是守护秘鲁记忆的远古之鼓。为了保护它，智者们将其分成四块碎片。数百年后，少年 Inti 与继承人 Killa 必须合起一枚神秘护身符，它将揭示寻回圣鼓的地图，使他们的民族认同免受黑暗力量侵害。",
+        "alt": "一男一女扶着一面大鼓"
+      },
+      "dos": {
+        "numero": "第二幕",
+        "titulo": "追寻与牺牲",
+        "texto": "在千年符号的指引下，Inti 与 Killa 走遍历史圣地，寻出圣鼓的每一块碎片并战胜守护灵。为了更崇高的使命，Inti 必须付出沉痛的代价，赌上自己的身份。",
+        "alt": "一男一女站在巨大的面具形象前"
+      },
+      "tres": {
+        "numero": "第三幕",
+        "titulo": "心跳重生",
+        "texto": "在最后的考验中，他们将面对大魔王的终极威胁。他们必须借助祖先的力量与护身符之间的联结，让 Wankar 再次响起，把无价的集体记忆归还给国家。",
+        "alt": "一男一女掌心相贴"
+      }
+    }
+  },
+  "portada": {
+    "lema": "感受秘鲁",
+    "promesa": "尽享一场注定成为感官盛宴的演出。",
+    "comprar": "购买门票",
+    "trailer": "观看视频",
+    "video": "DanSa 之夜的画面",
+    "pausar": "暂停视频",
+    "reproducir": "播放视频",
+    "bajar": "探索"
+  },
+  "sobre": {
+    "antetitulo": "关于 DanSa",
+    "titulo": "我们融合了秘鲁最引以为傲的两样瑰宝：美食与传统舞蹈。",
+    "texto": "通过创新的舞台呈现，观众将经历一场感官之旅，味道、节奏与美学交织，成就难忘的一夜。",
+    "altMarinera": "身着白色服装的一对舞者，男舞者高举帽子",
+    "altMascara": "金色烟雾中戴有角面具的舞者"
+  },
+  "sabores": {
+    "antetitulo": "味道",
+    "titulo": "其余的，请到餐桌上揭晓",
+    "tiempos": "道品鉴菜单",
+    "cocteles": "款鸡尾酒",
+    "duracion": "演出时长（约）",
+    "duracionValor": "2h 15",
+    "pista": "把光靠近些",
+    "alt": "隐于暗处的一道体验之作",
+    "nota": "菜单与鸡尾酒：限常规门票。"
+  },
+  "espectaculo": {
+    "antetitulo": "我们的演出",
+    "titulo": "WANKAR：圣鼓的传说"
+  },
+  "noche": {
+    "antetitulo": "DanSa 之夜",
+    "titulo": "音乐、舞蹈与餐桌",
+    "ampliar": "放大照片",
+    "anterior": "上一张",
+    "siguiente": "下一张",
+    "alt": {
+      "escenario": "舞台上的全体演员",
+      "musicos": "阳台上手持乐器的乐师",
+      "baile": "红色灯光下在台上起舞的一对舞者",
+      "copa": "手捧器皿的演员",
+      "servicio": "团队为餐桌上菜",
+      "publico": "角色在观众中起舞",
+      "danza": "星空下的舞蹈",
+      "pareja": "身着彩色服装的一对舞者",
+      "salon": "设有餐桌和 DanSa 屏幕的大厅",
+      "mesas": "就座的观众",
+      "elenco": "演员在舞台上致意"
+    }
+  },
+  "resenas": {
+    "antetitulo": "Tripadvisor",
+    "titulo": "观众带走的回忆",
+    "conteo": "{total} 条评价",
+    "escribir": "撰写评价",
+    "estrellas": "{n} 星（满分 5 星）",
+    "anterior": "上一条评价",
+    "siguiente": "下一条评价",
+    "lista": "发布于 Tripadvisor 的评价"
+  },
+  "lugar": {
+    "antetitulo": "座位图",
+    "titulo": "选择您的座位",
+    "desde": "起价",
+    "menu": "品鉴菜单，含酒精及无酒精饮品",
+    "soloShow": "不含品鉴菜单",
+    "platea": "池座",
+    "mezzanine": "楼座",
+    "cultural": "文化楼座",
+    "ver": "查看区域与票价",
+    "culturalNota": "仅限秘鲁观众。电话购票：01 219 9000。"
+  },
+  "final": {
+    "alt": "DanSa 呈献 Wankar：圣鼓的传说",
+    "titulo": "让鼓声响起"
+  },
+  "mapa": {
+    "antetitulo": "区域与票价",
+    "titulo": "座位图",
+    "bajada": "了解我们的座位区域",
+    "niveles": "楼层",
+    "platea": "池座",
+    "mezzanine": "楼座",
+    "tarifas": "票价与区域",
+    "zonas": {
+      "platea": "池座",
+      "plateaPosterior": "池座后区",
+      "mezzanine": "楼座",
+      "mezzaninePosterior": "楼座后区",
+      "cultural": "文化楼座"
+    },
+    "conadis": "CONADIS",
+    "menu": "品鉴菜单（含酒精及无酒精饮品）",
+    "soloShow": "不含品鉴菜单",
+    "culturalNota": "21:10 起入场；演出开始后不得进场。不含鸡尾酒，可单点饮品。仅限秘鲁观众：可致电 01 219 9000 购买（入场或购票时需出示 DNI 身份证）。",
+    "conadisNota": "CONADIS 票请致电 01 219 9000 或通过 WhatsApp 934 268 558 购买。入场必须出示 CONADIS 证和 DNI 身份证。陪同人员需自行购票。",
+    "plateaNota": "位于一层，视情况拼桌。轮椅及行动不便人士可通行。",
+    "mezzanineNota": "位于二层，座椅配拼桌，视野极佳。不适合轮椅或行动不便人士。",
+    "ayuda": "点击区域即可在图上查看位置。",
+    "informativo": "在 Joinnus 可以选择座位。CONADIS 票和文化楼座票需电话办理。",
+    "plano": "{nivel}平面图：前方为舞台，座位区以颜色区分",
+    "ampliar": "查看原始平面图",
+    "lupa": "移动鼠标即可放大查看。",
+    "lupaTactil": "滑动手指即可放大查看。"
+  },
+  "preguntas": {
+    "antetitulo": "FAQ",
+    "titulo": "常见问题",
+    "buscar": "搜索问题",
+    "vacio": "没有找到相关问题。",
+    "otra": "还有其他疑问？",
+    "contactar": "联系我们",
+    "validar": "待确认"
+  },
+  "contacto": {
+    "antetitulo": "订位",
+    "titulo": "联系我们",
+    "directo": "直接联系我们",
+    "whatsapp": "WhatsApp",
+    "llamar": "致电",
+    "correo": "电子邮件",
+    "horarioTitulo": "服务时间",
+    "corporativoTitulo": "企业及旅行社订位",
+    "form": {
+      "titulo": "给我们留言",
+      "nombre": "姓名",
+      "email": "电子邮件",
+      "telefono": "电话",
+      "asunto": "主题",
+      "mensaje": "留言内容",
+      "enviar": "发送留言",
+      "requerido": "此项为必填",
+      "correoInvalido": "请输入有效的电子邮件地址",
+      "demo": "这是原型演示：表单填写完整，但留言并未发送。",
+      "ejemplos": {
+        "nombre": "例如：王小明",
+        "email": "you@example.com",
+        "telefono": "例如：+51 999 999 999",
+        "asunto": "例如：团体订位",
+        "mensaje": "请告诉我们需要什么帮助"
+      }
+    },
+    "direccion": "地址",
+    "llegada": {
+      "titulo": "交通指南",
+      "comoLlegar": "在 Google 地图中打开",
+      "verEnMapa": "在地图上查看",
+      "localMarco": "DanSa 地图：Av. Rivera Navarrete 2692, Lince",
+      "estacionamientoMarco": "停车场地图：Calle Francisco Masías 2823, San Isidro",
+      "estaciona": {
+        "titulo": "停车场",
+        "texto": "演出期间免费。Calle Francisco Masías 2823, San Isidro。距 Av. Javier Prado 半个街区，La Positiva 大楼对面。仅限常规门票。"
+      },
+      "traslado": {
+        "titulo": "前往场馆的接送",
+        "texto": "提供从停车场到场馆的内部接送。接送服务不适合轮椅。"
+      },
+      "show": {
+        "titulo": "欣赏演出",
+        "texto": "Av. Rivera Navarrete 2692, Lince。"
+      }
+    }
+  },
+  "legal": {
+    "indice": "目录",
+    "aviso": "本译文仅供参考，以西班牙语版本为具有法律效力的版本。",
+    "subtituloTerminos": "晚餐秀购票"
+  },
+  "noEncontrada": {
+    "titulo": "这一幕不存在",
+    "volver": "返回首页"
+  }
+}

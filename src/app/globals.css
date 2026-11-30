@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  --color-noche: #0c0807;
+  --color-escena: #17100e;
+  --color-rojo: #e10715;
+  --color-oro: #d9a94e;
+  --color-crema: #f4ead9;
+  --font-titulo: var(--fuente-titulo), Georgia, "Songti SC", serif;
+  --font-texto: var(--fuente-texto), system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--color-noche); color: var(--color-crema); font-family: var(--font-texto); overflow-x: clip; }
+::selection { background: var(--color-rojo); color: #fff; }
+:focus-visible { outline: 2px solid var(--color-oro); outline-offset: 3px; }
+
+.contenedor { width: min(100% - 2.5rem, 76rem); margin-inline: auto; }
+.antetitulo { color: var(--color-oro); font-size: .78rem; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; }
+.titulo { font-family: var(--font-titulo); font-size: clamp(2rem, 4.6vw, 3.75rem); line-height: 1.08; text-wrap: balance; }
+
+.boton { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 3rem; padding: .75rem 1.75rem; border-radius: 999px; font-weight: 700; transition: transform .2s, background-color .2s; }
+.boton:hover { transform: translateY(-2px); }
+.boton-rojo { background: var(--color-rojo); color: #fff; }
+.boton-rojo:hover { background: #b9040f; }
+.boton-linea { border: 1px solid rgb(244 234 217 / .35); }
+.boton-linea:hover { background: rgb(244 234 217 / .1); }
+/* Onda de tambor */
+.boton-rojo::after { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 2px solid var(--color-rojo); opacity: 0; pointer-events: none; }
+.boton-rojo:hover::after, .latido::after { animation: onda 1.4s ease-out infinite; }
+@keyframes onda { 0% { opacity: .9; transform: scale(1); } 70%, 100% { opacity: 0; transform: scale(1.25, 1.7); } }
+
+/* Revelado: solo se oculta lo que el script marca, así el contenido existe sin JavaScript. */
+[data-revelar] { transition: opacity .9s ease, transform .9s cubic-bezier(.2, .7, .2, 1); }
+[data-revelar="oculto"] { opacity: 0; transform: translateY(2.5rem); }
+
+/* Telón */
+.telon { position: fixed; inset: 0; z-index: 100; animation: telon-fuera 0s 1.5s forwards; }
+.telon > span { position: absolute; top: 0; bottom: 0; width: 50.5%; background: repeating-linear-gradient(90deg, #4a0207 0, #96040e 4%, #3a0105 9%); animation: abrir 1s .5s cubic-bezier(.7, 0, .25, 1) forwards; }
+.telon > span:first-child { left: 0; --salida: -101%; }
+.telon > span:nth-child(2) { right: 0; --salida: 101%; }
+.telon > div { position: absolute; inset: 0; display: grid; place-content: center; animation: desvanecer .3s .4s forwards; }
+.telon-visto .telon { display: none; }
+@keyframes abrir { to { transform: translateX(var(--salida)); } }
+@keyframes desvanecer { to { opacity: 0; } }
+@keyframes telon-fuera { to { visibility: hidden; } }
+
+.entrada { animation: subir 1s cubic-bezier(.2, .7, .2, 1) both; }
+/* Se parte de .01 y no de 0 para que el navegador cuente el contenido como pintado (LCP). */
+@keyframes subir { from { opacity: .01; transform: translateY(1.5rem); } }
+
+/* Sabores: una luz recorre la foto en penumbra */
+.penumbra { --x: 50%; --y: 50%; }
+.penumbra img { filter: saturate(1.1); }
+.penumbra::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle 14rem at var(--x) var(--y), transparent 0, rgb(8 5 4 / .5) 60%, rgb(8 5 4 / .78) 100%); }
+@media (hover: none) {
+  @property --x { syntax: "<percentage>"; inherits: true; initial-value: 50%; }
+  @property --y { syntax: "<percentage>"; inherits: true; initial-value: 50%; }
+  .penumbra { animation: recorrer 7s ease-in-out infinite alternate; }
+}
+@keyframes recorrer { 0% { --x: 20%; --y: 30%; } 50% { --x: 75%; --y: 55%; } 100% { --x: 40%; --y: 78%; } }
+
+.campo { width: 100%; border-radius: .6rem; border: 1px solid rgb(244 234 217 / .45); background: var(--color-noche); padding: .75rem 1rem; color: var(--color-crema); }
+.campo::placeholder { color: rgb(244 234 217 / .55); }
+.campo[aria-invalid="true"] { border-color: #ff8a8f; }
+.pregunta summary::-webkit-details-marker { display: none; }
+/* El estilo "abierto" se retira en cuanto empieza a cerrarse. */
+.pregunta[open]:not([data-cerrando]) summary { background: var(--color-rojo); color: #fff; }
+.pregunta[open]:not([data-cerrando]) .signo { transform: rotate(45deg); }
+.mapa-oscuro { border: 0; filter: invert(.92) hue-rotate(180deg) saturate(.8); }
+.escena { animation: escena .6s ease both; }
+@keyframes escena { from { opacity: .01; } }
+.acercar { animation: acercar 8s ease-out both; }
+@keyframes acercar { from { transform: scale(1.12); } }
+
+.sin-barra { scrollbar-width: none; }
+.sin-barra::-webkit-scrollbar { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  /* Sin movimiento: el telón no se desliza, solo se desvanece. */
+  .telon { animation: desvanecer .5s 1s forwards, telon-fuera 0s 1.5s forwards !important; }
+}
+
+@keyframes meneo {
+  20% { transform: rotate(-16deg); }
+  45% { transform: rotate(12deg); }
+  70% { transform: rotate(-6deg); }
+}
+
+/* Video de portada sin bordes. */
+.video-integrado {
+  mask-image: linear-gradient(to bottom, #000 65%, transparent 98%);
+}
+@media (min-width: 64rem) {
+  .video-integrado {
+    mask-image:
+      linear-gradient(to right, transparent, rgb(0 0 0 / .35) 22%, #000 58%),
+      linear-gradient(to bottom, transparent, #000 22%, #000 62%, transparent 98%);
+    mask-composite: intersect;
+  }
+}
