@@ -10,22 +10,7 @@ function Idiomas() {
   const t = useTranslations("nav");
   const actual = useLocale();
   const ruta = usePathname();
-  const router = useRouter();
   return (
-    <>
-    {/* En pantallas táctiles, un desplegable nativo: más fácil de acertar con el dedo. */}
-    {/* Flecha propia: la de iOS sale oscura sobre este fondo y deja un hueco. */}
-    <div className="relative shrink-0 lg:hidden">
-      <select aria-label={t("idioma")} value={actual} onChange={(e) => router.replace(ruta, { locale: e.target.value as typeof actual })}
-        className="h-11 appearance-none rounded-full border border-crema/25 bg-noche pr-7 pl-3.5 text-base font-bold text-crema">
-        {idiomas.map(({ codigo, etiqueta }) => (
-          <option key={codigo} value={codigo} lang={codigo}>{etiqueta}</option>
-        ))}
-      </select>
-      <svg viewBox="0 0 12 8" aria-hidden className="pointer-events-none absolute top-1/2 right-3 h-2 w-3 -translate-y-1/2 text-oro" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-        <path d="m1.5 1.5 4.5 4.5 4.5-4.5" />
-      </svg>
-    </div>
     <ul aria-label={t("idioma")} className="flex items-center text-xs font-bold max-lg:hidden">
       {idiomas.map(({ codigo, etiqueta, nombre }) => (
         <li key={codigo}>
@@ -36,7 +21,35 @@ function Idiomas() {
         </li>
       ))}
     </ul>
-    </>
+  );
+}
+
+/** En celular los idiomas van dentro del menú, como un interruptor: la marca se desliza y luego cambia el idioma. */
+function InterruptorIdiomas() {
+  const t = useTranslations("nav");
+  const actual = useLocale();
+  const ruta = usePathname();
+  const router = useRouter();
+  const [elegido, setElegido] = useState(actual);
+  const posicion = idiomas.findIndex((i) => i.codigo === elegido);
+
+  useEffect(() => {
+    if (elegido === actual) return;
+    const espera = window.setTimeout(() => router.replace(ruta, { locale: elegido }), 350);
+    return () => window.clearTimeout(espera);
+  }, [elegido, actual, ruta, router]);
+
+  return (
+    <div role="group" aria-label={t("idioma")} className="relative mt-2 grid grid-cols-4 rounded-full border border-crema/20 bg-noche p-1 text-sm font-bold">
+      <span aria-hidden style={{ translate: `${posicion * 100}% 0` }}
+        className="absolute inset-y-1 left-1 w-[calc(25%-.125rem)] rounded-full bg-oro transition-[translate] duration-300 ease-out motion-reduce:transition-none" />
+      {idiomas.map(({ codigo, etiqueta, nombre }) => (
+        <button key={codigo} type="button" lang={codigo} title={nombre} aria-pressed={codigo === elegido} onClick={() => setElegido(codigo)}
+          className={`relative h-11 rounded-full transition-colors duration-300 ${codigo === elegido ? "text-noche" : "text-crema/80"}`}>
+          {etiqueta}
+        </button>
+      ))}
+    </div>
   );
 }
 
@@ -88,7 +101,10 @@ export function Header() {
         </button>
       </div>
       {abierto && (
-        <nav id="menu-movil" aria-label={t("principal")} className="entrada flex flex-col gap-2 border-t border-crema/10 px-6 py-4 lg:hidden">{enlaces}</nav>
+        <nav id="menu-movil" aria-label={t("principal")} className="entrada flex flex-col gap-2 border-t border-crema/10 px-6 py-4 lg:hidden">
+          {enlaces}
+          <InterruptorIdiomas />
+        </nav>
       )}
     </header>
   );
