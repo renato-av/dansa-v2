@@ -8,7 +8,7 @@ import { Gallery } from "@/components/Gallery";
 import { Hero } from "@/components/Hero";
 import { Reviews } from "@/components/Reviews";
 import { Seats } from "@/components/Seats";
-import { metadatos } from "@/config/seo";
+import { metadatos } from "@/config/titulos";
 import type { Idioma } from "@/i18n/routing";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]">) {

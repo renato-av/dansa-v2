@@ -50,6 +50,8 @@ export function Hero() {
       {/* El video no tiene marco: se funde con el fondo mediante máscaras (ver .video-integrado). */}
       <div className="video-integrado absolute inset-0 -z-10 lg:left-auto lg:w-[min(50vw,48rem)]">
         <video ref={video} src={temporada.videoPortada} poster={temporada.posterPortada} muted loop playsInline preload="none" aria-label={t("video")}
+          onLoadedMetadata={(e) => { e.currentTarget.currentTime = temporada.tramoVideo[0]; }}
+          onTimeUpdate={(e) => { if (e.currentTarget.currentTime >= temporada.tramoVideo[1]) e.currentTarget.currentTime = temporada.tramoVideo[0]; }}
           onPlay={() => setPausado(false)} onPause={() => setPausado(true)} className="size-full object-cover" />
       </div>
       {/* En pantallas angostas el texto va encima del video y necesita sombra. */}
@@ -60,18 +62,18 @@ export function Hero() {
         {pausado ? "▶" : "❚❚"}
       </button>
 
-      <div className="contenedor relative pt-28 pb-24">
+      <div className="contenedor relative pt-28 pb-24 [@media(max-height:500px)]:pt-20 [@media(max-height:500px)]:pb-6">
         <div className="max-lg:text-center lg:max-w-[48rem]">
           <h1>
-            <span className="entrada mt-4 block font-titulo text-[clamp(4rem,13vw,10rem)] leading-[.9] font-black tracking-tight uppercase" style={{ animationDelay: ".15s" }}>
+            <span className="entrada mt-4 block font-titulo text-[clamp(min(4rem,17vw),13vw,10rem)] leading-[.9] font-black tracking-tight uppercase [@media(max-height:500px)]:mt-0 [@media(max-height:500px)]:text-6xl" style={{ animationDelay: ".15s" }}>
               {s("nombre")}
             </span>
-            <span className="entrada mt-3 block font-titulo text-xl text-oro italic sm:text-3xl" style={{ animationDelay: ".3s" }}>{s("subtitulo")}</span>
+            <span className="entrada mt-3 block font-titulo text-xl text-oro italic sm:text-3xl [@media(max-height:500px)]:mt-1 [@media(max-height:500px)]:text-xl" style={{ animationDelay: ".3s" }}>{s("subtitulo")}</span>
           </h1>
           <div className="entrada" style={{ animationDelay: ".45s" }}>
-            <p className="mt-8 font-titulo text-3xl sm:text-4xl">{t("lema")}</p>
-            <p className="mt-2 max-w-md text-crema/80 max-lg:mx-auto">{t("promesa")}</p>
-            <div className="mt-8 flex flex-wrap gap-4 max-lg:justify-center">
+            <p className="mt-8 font-titulo text-3xl sm:text-4xl [@media(max-height:500px)]:mt-2 [@media(max-height:500px)]:text-2xl">{t("lema")}</p>
+            <p className="mt-2 max-w-md text-crema/80 max-lg:mx-auto [@media(max-height:500px)]:hidden">{t("promesa")}</p>
+            <div className="mt-8 flex flex-wrap gap-4 max-lg:justify-center [@media(max-height:500px)]:mt-3">
               <a href={site.comprar} target="_blank" rel="noopener" className="boton boton-rojo">{t("comprar")}</a>
               <button type="button" className="boton boton-linea" onClick={() => { setTrailer(true); video.current?.pause(); dialogo.current?.showModal(); }}>
                 ▶ {t("trailer")}

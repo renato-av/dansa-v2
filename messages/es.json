@@ -1,29 +1,22 @@
 {
   "meta": {
     "inicio": {
-      "titulo": "Inicio - DanSa",
-      "descripcion": "Déjate sorprender por DanSa, una noche llena de magia donde la gastronomía y la música se unen para llevarte en un viaje sensorial por el Perú."
+      "titulo": "Inicio - DanSa"
     },
-    "compartir": "DanSa - Danzas y Sabores del Perú",
     "mapa": {
-      "titulo": "Mapa de Asientos",
-      "descripcion": "Zonas y precios de platea y mezzanine en DanSa, la cena show de danzas y sabores del Perú en Lima."
+      "titulo": "Mapa de Asientos"
     },
     "preguntas": {
-      "titulo": "Preguntas Frecuentes",
-      "descripcion": "Reservas, horarios, estacionamiento, accesibilidad y alergias: resuelve tus dudas antes de vivir DanSa."
+      "titulo": "Preguntas Frecuentes"
     },
     "contacto": {
-      "titulo": "Contacto",
-      "descripcion": "Reserva o escríbenos: DanSa, Av. Rivera Navarrete 2692, Lima. Reservas corporativas y agencias de viajes."
+      "titulo": "Contacto"
     },
     "privacidad": {
-      "titulo": "Políticas de privacidad",
-      "descripcion": "Privacidad y protección de datos personales de Dansa del Perú S.A.C."
+      "titulo": "Políticas de privacidad"
     },
     "terminos": {
-      "titulo": "Términos y condiciones",
-      "descripcion": "Términos y condiciones de compra de entradas para la cena show DanSa."
+      "titulo": "Términos y condiciones"
     }
   },
   "nav": {
@@ -208,7 +201,7 @@
     "llamar": "Llamar",
     "correo": "Correo",
     "horarioTitulo": "Horario de atención",
-    "corporativoTitulo": "Reservas Corporativa y de Agencias de viajes",
+    "corporativoTitulo": "Reservas Corporativas y de Agencias de viajes",
     "form": {
       "titulo": "Dejar un mensaje",
       "nombre": "Nombre completo",

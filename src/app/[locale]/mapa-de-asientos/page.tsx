@@ -1,8 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Migas } from "@/components/Migas";
 import { PageHeader } from "@/components/PageHeader";
 import { SeatMap } from "@/components/SeatMap";
-import { metadatos } from "@/config/seo";
+import { metadatos } from "@/config/titulos";
 import type { Idioma } from "@/i18n/routing";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/mapa-de-asientos">) {
@@ -15,7 +14,6 @@ export default async function Page({ params }: PageProps<"/[locale]/mapa-de-asie
   const t = await getTranslations("mapa");
   return (
     <>
-      <Migas locale={locale} pagina="mapa" />
       <PageHeader antetitulo={t("antetitulo")} titulo={t("titulo")} bajada={t("bajada")} imagen="/media/cabecera-mapa.jpg" />
       <SeatMap />
     </>

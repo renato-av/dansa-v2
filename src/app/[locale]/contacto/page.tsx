@@ -2,10 +2,9 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ContactForm } from "@/components/ContactForm";
 import { Icono, type NombreIcono } from "@/components/Icono";
 import { Llegada } from "@/components/Llegada";
-import { Migas } from "@/components/Migas";
 import { PageHeader } from "@/components/PageHeader";
 import { Reveal } from "@/components/Reveal";
-import { metadatos } from "@/config/seo";
+import { metadatos } from "@/config/titulos";
 import { site } from "@/config/site";
 import type { Idioma } from "@/i18n/routing";
 
@@ -37,7 +36,6 @@ export default async function Page({ params }: PageProps<"/[locale]/contacto">) 
 
   return (
     <>
-      <Migas locale={locale} pagina="contacto" />
       <PageHeader antetitulo={t("antetitulo")} titulo={t("titulo")} imagen="/media/cabecera-contacto.jpg" />
 
       <section className="contenedor py-16">

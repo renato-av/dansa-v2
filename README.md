@@ -1,6 +1,6 @@
 # DanSa · maqueta de rediseño
 
-Propuesta conceptual. No es el sitio oficial y está marcada como `noindex`. El detalle está en `PLAN.md`.
+Propuesta conceptual. No es el sitio oficial y está marcada como `noindex` para no competir con el sitio real. El detalle está en `PLAN.md`.
 
 ```bash
 pnpm install
@@ -15,15 +15,6 @@ pnpm build && pnpm start
 - Volver a descargar los archivos del sitio actual: `node scripts/descargar-media.mjs`
 - Volver a detectar las zonas de los planos: `node scripts/detectar-asientos.mjs`
 
-## Ramas
-
-| Rama | `seoActivo` en `src/config/modo.ts` | Uso |
-|---|---|---|
-| `master` | `false` | Demo para mostrar: sin descripciones, `canonical`, `hreflang`, Open Graph, datos estructurados ni sitemap, y siempre `noindex` |
-| `develop` | `true` | Versión con SEO completo |
-
-El trabajo se hace en `develop` y se pasa a `master` con `git merge develop`: `master` conserva su `false`. No fusionar `master` en `develop`, porque apagaría el SEO.
-
 ## Al lanzar
 
-Desde una rama con `seoActivo` en `true`, compilar con `SITIO_INDEXABLE=1` (quita el `noindex`) y, si el dominio no es `https://dansa.pe`, con `SITE_URL=...`. Antes, revisar la sección 8 de `PLAN.md`. El formulario de contacto no envía nada todavía.
+La maqueta no incluye SEO (se implementa si el proyecto avanza): faltan descripciones, `canonical`, `hreflang`, Open Graph, datos estructurados, sitemap y las redirecciones desde las direcciones antiguas, y hay que quitar el `noindex` (`next.config.ts` y `src/app/[locale]/layout.tsx`). La sección 8 de `PLAN.md` dice qué revisar, y el historial de git conserva una primera implementación (commit "Maqueta de rediseño de dansa.pe con SEO"). El formulario de contacto no envía nada todavía.

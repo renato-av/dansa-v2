@@ -263,6 +263,8 @@ No se corrigen por cuenta propia cuando cambian el sentido.
 
 ## 14. Estado (30/11/2026)
 
+**Actualización 01/12/2026:** se retiró el SEO de la maqueta y se trabaja solo en `master`. Las secciones sobre SEO quedan como plan para cuando el proyecto avance; la medición de SEO 100 de más abajo es de la versión anterior.
+
 **Hechas las fases 0 a 6.** Seis páginas en cuatro idiomas.
 
 ### Cambios respecto al plan

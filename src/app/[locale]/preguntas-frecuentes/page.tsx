@@ -1,8 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Faq } from "@/components/Faq";
-import { Migas } from "@/components/Migas";
 import { PageHeader } from "@/components/PageHeader";
-import { metadatos } from "@/config/seo";
+import { metadatos } from "@/config/titulos";
 import { Link } from "@/i18n/navigation";
 import type { Idioma } from "@/i18n/routing";
 import { leerContenido, type Preguntas } from "@/lib/contenido";
@@ -18,7 +17,6 @@ export default async function Page({ params }: PageProps<"/[locale]/preguntas-fr
   const { grupos } = await leerContenido<Preguntas>(locale, "preguntas");
   return (
     <>
-      <Migas locale={locale} pagina="preguntas" />
       <PageHeader antetitulo={t("antetitulo")} titulo={t("titulo")} imagen="/media/cabecera-preguntas.jpg" />
       <Faq grupos={grupos} />
       <p className="pb-24 text-center">

@@ -101,3 +101,15 @@ body { background: var(--color-noche); color: var(--color-crema); font-family: v
     mask-composite: intersect;
   }
 }
+
+/* En celular los botones flotantes se apartan al bajar y vuelven al subir. */
+@media (max-width: 39.99rem) {
+  .flotante {
+    transition: translate .3s, opacity .3s;
+  }
+  html[data-bajando] .flotante:not(:focus-visible) {
+    translate: 0 150%;
+    opacity: 0;
+    pointer-events: none;
+  }
+}

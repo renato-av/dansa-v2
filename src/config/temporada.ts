@@ -1,6 +1,8 @@
 /** Todo lo que cambia al estrenar una temporada: archivos y colores de ambiente. */
 export const temporada = {
   videoPortada: "/media/portada.mp4",
+  // Segundos que se repiten: fuera quedan el montaje inicial, los rótulos incrustados y la cortinilla final.
+  tramoVideo: [3.9, 26],
   posterPortada: "/media/acto-2.jpg",
   fondoPortada: "/media/wankar-749.jpg",
   trailerYoutube: "WjvUK2u-QdA",

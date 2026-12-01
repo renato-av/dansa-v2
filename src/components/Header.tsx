@@ -4,23 +4,33 @@ import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
 import { idiomas, nav, site } from "@/config/site";
-import { Link, usePathname } from "@/i18n/navigation";
+import { Link, usePathname, useRouter } from "@/i18n/navigation";
 
 function Idiomas() {
   const t = useTranslations("nav");
   const actual = useLocale();
   const ruta = usePathname();
+  const router = useRouter();
   return (
-    <ul aria-label={t("idioma")} className="flex items-center text-xs font-bold">
+    <>
+    {/* En pantallas táctiles, un desplegable nativo: más fácil de acertar con el dedo. */}
+    <select aria-label={t("idioma")} value={actual} onChange={(e) => router.replace(ruta, { locale: e.target.value as typeof actual })}
+      className="h-11 shrink-0 rounded-full border border-crema/25 bg-noche px-2 text-sm font-bold text-crema lg:hidden">
+      {idiomas.map(({ codigo, etiqueta }) => (
+        <option key={codigo} value={codigo} lang={codigo}>{etiqueta}</option>
+      ))}
+    </select>
+    <ul aria-label={t("idioma")} className="flex items-center text-xs font-bold max-lg:hidden">
       {idiomas.map(({ codigo, etiqueta, nombre }) => (
         <li key={codigo}>
           <Link href={ruta} locale={codigo} lang={codigo} title={nombre} aria-current={codigo === actual ? "true" : undefined}
-            className={`block min-w-6 px-1.5 py-2 text-center whitespace-nowrap max-sm:px-0.5 ${codigo === actual ? "text-oro" : "text-crema/80 hover:text-oro"}`}>
+            className={`block min-w-6 px-1.5 py-2 text-center whitespace-nowrap ${codigo === actual ? "text-oro" : "text-crema/80 hover:text-oro"}`}>
             {etiqueta}
           </Link>
         </li>
       ))}
     </ul>
+    </>
   );
 }
 

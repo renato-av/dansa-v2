@@ -5,8 +5,11 @@ export const routing = defineRouting({
   defaultLocale: "es",
   localePrefix: "as-needed",
   localeDetection: false,
-  // Los hreflang van en los metadatos de cada página y en el sitemap.
+  // Sin cabeceras hreflang: el SEO no forma parte de la maqueta.
   alternateLinks: false,
 });
 
 export type Idioma = (typeof routing.locales)[number];
+
+/** Valor de `lang` de cada idioma. */
+export const codigos: Record<Idioma, string> = { es: "es-PE", en: "en", zh: "zh-CN", pt: "pt-BR" };

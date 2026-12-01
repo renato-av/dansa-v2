@@ -1,29 +1,22 @@
 {
   "meta": {
     "inicio": {
-      "titulo": "DanSa - Danças e Sabores do Peru | Jantar show em Lima",
-      "descripcion": "Deixe-se surpreender pelo DanSa, uma noite cheia de magia onde a gastronomia e a música se unem para levar você a uma viagem sensorial pelo Peru."
+      "titulo": "DanSa - Danças e Sabores do Peru | Jantar show em Lima"
     },
-    "compartir": "DanSa - Danças e Sabores do Peru",
     "mapa": {
-      "titulo": "Mapa de Assentos",
-      "descripcion": "Setores e preços de plateia e mezanino no DanSa, o jantar show de danças e sabores do Peru em Lima."
+      "titulo": "Mapa de Assentos"
     },
     "preguntas": {
-      "titulo": "Perguntas Frequentes",
-      "descripcion": "Reservas, horários, estacionamento, acessibilidade e alergias: tire suas dúvidas antes de viver o DanSa."
+      "titulo": "Perguntas Frequentes"
     },
     "contacto": {
-      "titulo": "Contato",
-      "descripcion": "Reserve ou escreva para nós: DanSa, Av. Rivera Navarrete 2692, Lima. Reservas corporativas e de agências de viagem."
+      "titulo": "Contato"
     },
     "privacidad": {
-      "titulo": "Política de Privacidade",
-      "descripcion": "Privacidade e proteção de dados pessoais da Dansa del Perú S.A.C."
+      "titulo": "Política de Privacidade"
     },
     "terminos": {
-      "titulo": "Termos e Condições",
-      "descripcion": "Termos e condições de compra de ingressos para o jantar show DanSa."
+      "titulo": "Termos e Condições"
     }
   },
   "nav": {

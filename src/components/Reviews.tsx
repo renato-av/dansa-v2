@@ -32,7 +32,7 @@ export function Reviews() {
         </ul>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
           <button type="button" className="boton boton-linea" aria-label={t("anterior")} onClick={() => desplazar(pista.current, -1)}>←</button>
-          <a href={site.tripadvisor} target="_blank" rel="noopener" className="boton boton-linea">{t("escribir")}</a>
+          <a href={site.tripadvisor} target="_blank" rel="noopener" className="boton boton-linea max-sm:order-last">{t("escribir")}</a>
           <button type="button" className="boton boton-linea" aria-label={t("siguiente")} onClick={() => desplazar(pista.current, 1)}>→</button>
         </div>
       </div>

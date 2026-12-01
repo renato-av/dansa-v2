@@ -1,6 +1,5 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { indexable } from "@/config/seo";
 import { site } from "@/config/site";
 import { Link } from "@/i18n/navigation";
 import { Icono } from "./Icono";
@@ -42,7 +41,7 @@ export function Footer() {
         </div>
       </div>
       <div className="contenedor flex flex-wrap items-center justify-between gap-4 border-t border-white/30 pt-6">
-        <p>{!indexable && t("maqueta")}</p>
+        <p>{t("maqueta")}</p>
         <ul className="flex gap-3">
           {site.redes.map((r) => (
             <li key={r.nombre}>

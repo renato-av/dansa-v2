@@ -1,7 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { LegalPage } from "@/components/LegalPage";
-import { Migas } from "@/components/Migas";
-import { metadatos } from "@/config/seo";
+import { metadatos } from "@/config/titulos";
 import type { Idioma } from "@/i18n/routing";
 import { leerContenido, type Legal } from "@/lib/contenido";
 
@@ -17,7 +16,6 @@ export default async function Page({ params }: PageProps<"/[locale]/terminos-y-c
   const { secciones } = await leerContenido<Legal>(locale, "terminos");
   return (
     <>
-      <Migas locale={locale} pagina="terminos" />
       <LegalPage titulo={t("titulo")} subtitulo={legal("subtituloTerminos")} secciones={secciones} />
     </>
   );
