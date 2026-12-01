@@ -14,12 +14,18 @@ function Idiomas() {
   return (
     <>
     {/* En pantallas táctiles, un desplegable nativo: más fácil de acertar con el dedo. */}
-    <select aria-label={t("idioma")} value={actual} onChange={(e) => router.replace(ruta, { locale: e.target.value as typeof actual })}
-      className="h-11 shrink-0 rounded-full border border-crema/25 bg-noche px-2 text-sm font-bold text-crema lg:hidden">
-      {idiomas.map(({ codigo, etiqueta }) => (
-        <option key={codigo} value={codigo} lang={codigo}>{etiqueta}</option>
-      ))}
-    </select>
+    {/* Flecha propia: la de iOS sale oscura sobre este fondo y deja un hueco. */}
+    <div className="relative shrink-0 lg:hidden">
+      <select aria-label={t("idioma")} value={actual} onChange={(e) => router.replace(ruta, { locale: e.target.value as typeof actual })}
+        className="h-11 appearance-none rounded-full border border-crema/25 bg-noche pr-7 pl-3.5 text-base font-bold text-crema">
+        {idiomas.map(({ codigo, etiqueta }) => (
+          <option key={codigo} value={codigo} lang={codigo}>{etiqueta}</option>
+        ))}
+      </select>
+      <svg viewBox="0 0 12 8" aria-hidden className="pointer-events-none absolute top-1/2 right-3 h-2 w-3 -translate-y-1/2 text-oro" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+        <path d="m1.5 1.5 4.5 4.5 4.5-4.5" />
+      </svg>
+    </div>
     <ul aria-label={t("idioma")} className="flex items-center text-xs font-bold max-lg:hidden">
       {idiomas.map(({ codigo, etiqueta, nombre }) => (
         <li key={codigo}>
